@@ -1,0 +1,11 @@
+description: Custom subnode 
+compatible: "techleef,mysubnode"
+
+properties:
+  my-property:
+    type: int
+    description: var1 
+  my-other-prop: 
+    type: string 
+    description: var2 
+    required: false
